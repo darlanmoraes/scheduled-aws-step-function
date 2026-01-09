@@ -12,7 +12,7 @@
     "uuid": "3.3.3"
   },
   "devDependencies": {
-    "aws-sdk": "2.562.0",
+    "aws-sdk": "2.1693.0",
     "serverless": "1.56.1",
     "serverless-step-functions": "2.11.0",
     "serverless-pseudo-parameters": "2.4.0"
